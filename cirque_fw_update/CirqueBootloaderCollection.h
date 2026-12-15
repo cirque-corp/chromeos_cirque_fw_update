@@ -17,6 +17,7 @@ limitations under the License.
 #ifndef __CIRQUE_BOOTLOADER_COLLECTION_H__
 #define __CIRQUE_BOOTLOADER_COLLECTION_H__
 
+#include <cstdint>
 #include <string>
 #include <vector>
 using namespace std;
